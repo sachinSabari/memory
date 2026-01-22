@@ -1,0 +1,96 @@
+.game-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 50%;              /* 50% width */
+  padding: 8px 12px;       /* 50% of 16px 24px */
+
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: #ffffff;
+
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+
+  border-bottom: 3px solid #ffcc00;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+
+  text-transform: uppercase;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.game-header:hover {
+  box-shadow: 0 0 15px rgba(255, 204, 0, 0.8);
+}
+@media (max-width: 768px) {
+  .game-header {
+    padding: 10px 14px;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .game-header {
+    padding: 8px 10px;
+    font-size: 1rem;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* Stats container */
+.stat {
+  display: flex;
+  flex-direction: column;     /* one by one */
+  gap: 8px;
+
+  width: 50%;
+  margin: 12px auto;
+
+  padding: 10px 12px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+
+  box-sizing: border-box;
+}
+
+/* Each stat row */
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 6px 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+}
+
+/* Label (Score, Moves) */
+.stat-level {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffcc00;
+}
+
+/* Value (0, 0) */
+.stat-val {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Mobile optimization */
+@media (max-width: 768px) {
+  .stat {
+    width: 100%;
+    padding: 8px;
+  }
+
+  .stat-level,
+  .stat-val {
+    font-size: 0.9rem;
+  }
+}
